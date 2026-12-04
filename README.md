@@ -6,6 +6,12 @@ DramaForge 的用户可见变更记录，按版本列出新增功能、体验改
 
 ## [Unreleased]
 
+## [1.18.2] - 2026-12-04
+
+### Changed
+
+- 画布左上角侧栏开关改为带方向箭头的面板图标，展开/收起时位置固定且键盘操作不丢焦点；画布右下角不再显示 React Flow 标识。
+
 ## [1.18.1] - 2026-11-24
 
 ### Changed
@@ -505,4 +511,4 @@ DramaForge 的用户可见变更记录，按版本列出新增功能、体验改
 - 部分功能仍需服务端配合，暂不能作为完整生产能力使用。
 
 ---
-<sub>自动同步自内部仓库 · 更新于 2026-11-24 · <a href="https://hi.roshanca.com/dramaforge-changelog/">网页版</a></sub>
+<sub>自动同步自内部仓库 · 更新于 2026-12-04 · <a href="https://hi.roshanca.com/dramaforge-changelog/">网页版</a></sub>
