@@ -6,6 +6,10 @@ DramaForge 的用户可见变更记录，按版本列出新增功能、体验改
 
 ## [Unreleased]
 
+### Fixed
+
+- 项目中心只有一页项目时不再误显示「加载更多」；即使异常重复加载，同一项目也只保留一张卡片。
+
 ## [1.19.0] - 2026-12-04
 
 ### Changed
@@ -534,4 +538,4 @@ DramaForge 的用户可见变更记录，按版本列出新增功能、体验改
 - 部分功能仍需服务端配合，暂不能作为完整生产能力使用。
 
 ---
-<sub>自动同步自内部仓库 · 更新于 2026-12-04 · <a href="https://hi.roshanca.com/dramaforge-changelog/">网页版</a></sub>
+<sub>自动同步自内部仓库 · 更新于 2026-12-08 · <a href="https://hi.roshanca.com/dramaforge-changelog/">网页版</a></sub>
